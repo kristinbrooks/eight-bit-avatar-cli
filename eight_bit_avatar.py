@@ -1,7 +1,8 @@
 """
 File: eight_bit_avatar.py
 ---------------------------
-This program
+This program gets a series of color and style selections from the user and then pops up a window
+with their customized avatar at the end.
 """
 import tkinter
 # from PIL import Image
