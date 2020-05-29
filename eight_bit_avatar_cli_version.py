@@ -1,11 +1,11 @@
 """
-File: eight_bit_avatar.py
+File: eight_bit_avatar_cli_version.py
 ---------------------------
 This program gets a series of color and style selections from the user and then pops up a window
 with their customized avatar at the end.
 """
 import tkinter
-# from PIL import Image
+
 
 CANVAS_WIDTH = 800
 CANVAS_HEIGHT = 800
@@ -292,16 +292,6 @@ def is_feature_wanted(prompt):
         want_feature = (input('Please answer yes or no: ')).lower()
     feature = True if (want_feature == 'yes' or want_feature == 'y') else False
     return feature
-
-
-# this function code was copied from the following stack overflow page:
-# https://stackoverflow.com/questions/9886274/how-can-i-convert-canvas-content-to-an-image
-# def save_as_png(canvas, file_name):
-#     # save postscipt image
-#     canvas.postscript(file=file_name + '.eps')
-#     # use PIL to convert to PNG
-#     img = Image.open(file_name + '.eps')
-#     img.save(file_name + '.png', 'png')
 
 
 def draw_avatar(canvas, top_style, hair_style, hair_color, beard, skin_colors_pair, eye_color, glasses):
